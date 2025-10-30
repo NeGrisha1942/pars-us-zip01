@@ -1,0 +1,14 @@
+{
+  "name": "church-email-finder",
+  "type": "module",
+  "dependencies": {
+    "axios": "^1.13.1",
+    "cheerio": "^1.1.2",
+    "dotenv": "^16.6.1",
+    "zipcodes": "^8.0.0"
+  },
+  "scripts": {
+    "find-emails": "node email-finder.js",
+    "find-emails-custom": "node email-finder.js my_file.json"
+  }
+}
